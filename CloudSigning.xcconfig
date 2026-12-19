@@ -1,0 +1,5 @@
+// Shared by the CloudDebug and CloudRelease configurations.
+// Use the same Apple developer team and registered bundle ID on all platforms.
+ANYEMAIL_TEAM =
+ANYEMAIL_BUNDLE_ID = com.example.AnyEmail.cloud
+#include? "CloudSigning.local.xcconfig"

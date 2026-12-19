@@ -1,0 +1,758 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07B5458ADCC4F17BA03CAE0A /* MailList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512AA0C0EDA7DE12B2F68FE4 /* MailList.swift */; };
+		09C7D18C6C55193C23A8A143 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 60E11C8C5AD900A390D65A2E /* Assets.xcassets */; };
+		269A0C232357CCF74C73330C /* Examples.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B37507ABA5547FB07D1B86 /* Examples.swift */; };
+		2DC2BD78B11BE847D91CC30D /* Push.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52E07E77D4B9AB644E393B8C /* Push.swift */; };
+		30ABF6E120B427F96D4CA7E2 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 358760E0016FBDA612ED6D7A /* Message.swift */; };
+		4E51E91C65FEF2F2124B693F /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B3B8A52BF20428D66C91D0 /* Transport.swift */; };
+		60DB5B9B0C13DC0CB28B6284 /* MessageReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9ADA77C942684552AF4340 /* MessageReader.swift */; };
+		86536BB6270B0D21B6E12C2B /* AppleServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B53B64B68D42DA24C72406 /* AppleServices.swift */; };
+		B01F56ADBB22858533422B2C /* MailStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDFF36C1CF645F513668CA9E /* MailStore.swift */; };
+		B3332BDD79C10A2277EC9A37 /* Sidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B610A3D87D5F9BD3E0837C /* Sidebar.swift */; };
+		B9F905155003350CBD488E9E /* AnyEmailApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70FF0B7D040088092CC5974 /* AnyEmailApp.swift */; };
+		C042DA7CAC88DE4E3F9F0E0F /* SyncSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB575F9629FCBD82B449659F /* SyncSettings.swift */; };
+		CA1F4A25A57F5843C4C06409 /* AccountSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40E2F5B8A5B2B53CE8CF961 /* AccountSync.swift */; };
+		E1DAC01A04FFDAF0567AB0B1 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882B8844662D4B7420B3A6E7 /* Models.swift */; };
+		EC5E081B5BBA46F529B55329 /* MailSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52A0E5E588464403EE9BB5E5 /* MailSheets.swift */; };
+		F6C9905DF01E94C07AEA6F93 /* MailboxUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3955F967EA073F449ED7F89F /* MailboxUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		56EC70B15A5C672A3E8003AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 456FA4F5E4E871F531832676 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 14A010AC4F099164569145C3;
+			remoteInfo = AnyEmail;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A79DF875D14727B36385890 /* AnyEmail-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AnyEmail-macOS.entitlements"; sourceTree = "<group>"; };
+		358760E0016FBDA612ED6D7A /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		3955F967EA073F449ED7F89F /* MailboxUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailboxUITests.swift; sourceTree = "<group>"; };
+		512AA0C0EDA7DE12B2F68FE4 /* MailList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailList.swift; sourceTree = "<group>"; };
+		52A0E5E588464403EE9BB5E5 /* MailSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailSheets.swift; sourceTree = "<group>"; };
+		52E07E77D4B9AB644E393B8C /* Push.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Push.swift; sourceTree = "<group>"; };
+		5B6B2A03026AB59C2A142168 /* AnyEmail.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AnyEmail.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5DD0B4B535F62B44636FD648 /* AnyEmail-iCloud.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AnyEmail-iCloud.entitlements"; sourceTree = "<group>"; };
+		60B37507ABA5547FB07D1B86 /* Examples.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Examples.swift; sourceTree = "<group>"; };
+		60E11C8C5AD900A390D65A2E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		614AD0E29B927F32B9B93611 /* AnyEmailUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AnyEmailUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		715994B2661D92F20D7AD056 /* AnyEmail-iCloud-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AnyEmail-iCloud-macOS.entitlements"; sourceTree = "<group>"; };
+		73B53B64B68D42DA24C72406 /* AppleServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleServices.swift; sourceTree = "<group>"; };
+		882B8844662D4B7420B3A6E7 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AC9ADA77C942684552AF4340 /* MessageReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageReader.swift; sourceTree = "<group>"; };
+		BDFF36C1CF645F513668CA9E /* MailStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailStore.swift; sourceTree = "<group>"; };
+		BE81ECB3A28B8A1ACBD8B920 /* MobileInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = MobileInfo.plist; sourceTree = "<group>"; };
+		C40E2F5B8A5B2B53CE8CF961 /* AccountSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSync.swift; sourceTree = "<group>"; };
+		CC1B0A26640CB80AB1B63520 /* Push.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Push.entitlements; sourceTree = "<group>"; };
+		DB1C3DE4F0CCCE92D6F89B41 /* CloudSigning.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = CloudSigning.xcconfig; sourceTree = "<group>"; };
+		DB575F9629FCBD82B449659F /* SyncSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncSettings.swift; sourceTree = "<group>"; };
+		F0B3B8A52BF20428D66C91D0 /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+		F4B610A3D87D5F9BD3E0837C /* Sidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sidebar.swift; sourceTree = "<group>"; };
+		F70FF0B7D040088092CC5974 /* AnyEmailApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnyEmailApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06DA63225CDF2EDA62919F2E /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				3955F967EA073F449ED7F89F /* MailboxUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		7A9611067AA517EF1D874CB7 = {
+			isa = PBXGroup;
+			children = (
+				715994B2661D92F20D7AD056 /* AnyEmail-iCloud-macOS.entitlements */,
+				5DD0B4B535F62B44636FD648 /* AnyEmail-iCloud.entitlements */,
+				0A79DF875D14727B36385890 /* AnyEmail-macOS.entitlements */,
+				BE81ECB3A28B8A1ACBD8B920 /* MobileInfo.plist */,
+				CC1B0A26640CB80AB1B63520 /* Push.entitlements */,
+				8DEFA037346F902321291F96 /* AnyEmail */,
+				F70B64C9EED8A96314446E85 /* App */,
+				06DA63225CDF2EDA62919F2E /* UITests */,
+				D1741EC7F03EF0D491787811 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8DEFA037346F902321291F96 /* AnyEmail */ = {
+			isa = PBXGroup;
+			children = (
+				DB1C3DE4F0CCCE92D6F89B41 /* CloudSigning.xcconfig */,
+			);
+			name = AnyEmail;
+			path = .;
+			sourceTree = "<group>";
+		};
+		D1741EC7F03EF0D491787811 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5B6B2A03026AB59C2A142168 /* AnyEmail.app */,
+				614AD0E29B927F32B9B93611 /* AnyEmailUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F70B64C9EED8A96314446E85 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C40E2F5B8A5B2B53CE8CF961 /* AccountSync.swift */,
+				F70FF0B7D040088092CC5974 /* AnyEmailApp.swift */,
+				73B53B64B68D42DA24C72406 /* AppleServices.swift */,
+				60E11C8C5AD900A390D65A2E /* Assets.xcassets */,
+				60B37507ABA5547FB07D1B86 /* Examples.swift */,
+				512AA0C0EDA7DE12B2F68FE4 /* MailList.swift */,
+				52A0E5E588464403EE9BB5E5 /* MailSheets.swift */,
+				BDFF36C1CF645F513668CA9E /* MailStore.swift */,
+				358760E0016FBDA612ED6D7A /* Message.swift */,
+				AC9ADA77C942684552AF4340 /* MessageReader.swift */,
+				882B8844662D4B7420B3A6E7 /* Models.swift */,
+				52E07E77D4B9AB644E393B8C /* Push.swift */,
+				F4B610A3D87D5F9BD3E0837C /* Sidebar.swift */,
+				DB575F9629FCBD82B449659F /* SyncSettings.swift */,
+				F0B3B8A52BF20428D66C91D0 /* Transport.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		14A010AC4F099164569145C3 /* AnyEmail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70C24EEDCF7618C1A9F5A0DC /* Build configuration list for PBXNativeTarget "AnyEmail" */;
+			buildPhases = (
+				20716FD258096D6196B18FFE /* Sources */,
+				AE1E1408EB0084166B493C81 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AnyEmail;
+			packageProductDependencies = (
+			);
+			productName = AnyEmail;
+			productReference = 5B6B2A03026AB59C2A142168 /* AnyEmail.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E73258D004F673A19A25D04B /* AnyEmailUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60478EF65F84193C96D3A088 /* Build configuration list for PBXNativeTarget "AnyEmailUITests" */;
+			buildPhases = (
+				0AF8A71F84004B54543D6CA7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B45E213D1524C2344489C3B /* PBXTargetDependency */,
+			);
+			name = AnyEmailUITests;
+			packageProductDependencies = (
+			);
+			productName = AnyEmailUITests;
+			productReference = 614AD0E29B927F32B9B93611 /* AnyEmailUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		456FA4F5E4E871F531832676 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					E73258D004F673A19A25D04B = {
+						TestTargetID = 14A010AC4F099164569145C3;
+					};
+				};
+			};
+			buildConfigurationList = 28D43F04E546F15A33C49BA2 /* Build configuration list for PBXProject "AnyEmail" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7A9611067AA517EF1D874CB7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D1741EC7F03EF0D491787811 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				14A010AC4F099164569145C3 /* AnyEmail */,
+				E73258D004F673A19A25D04B /* AnyEmailUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AE1E1408EB0084166B493C81 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09C7D18C6C55193C23A8A143 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0AF8A71F84004B54543D6CA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6C9905DF01E94C07AEA6F93 /* MailboxUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20716FD258096D6196B18FFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA1F4A25A57F5843C4C06409 /* AccountSync.swift in Sources */,
+				B9F905155003350CBD488E9E /* AnyEmailApp.swift in Sources */,
+				86536BB6270B0D21B6E12C2B /* AppleServices.swift in Sources */,
+				269A0C232357CCF74C73330C /* Examples.swift in Sources */,
+				07B5458ADCC4F17BA03CAE0A /* MailList.swift in Sources */,
+				EC5E081B5BBA46F529B55329 /* MailSheets.swift in Sources */,
+				B01F56ADBB22858533422B2C /* MailStore.swift in Sources */,
+				30ABF6E120B427F96D4CA7E2 /* Message.swift in Sources */,
+				60DB5B9B0C13DC0CB28B6284 /* MessageReader.swift in Sources */,
+				E1DAC01A04FFDAF0567AB0B1 /* Models.swift in Sources */,
+				2DC2BD78B11BE847D91CC30D /* Push.swift in Sources */,
+				B3332BDD79C10A2277EC9A37 /* Sidebar.swift in Sources */,
+				C042DA7CAC88DE4E3F9F0E0F /* SyncSettings.swift in Sources */,
+				4E51E91C65FEF2F2124B693F /* Transport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B45E213D1524C2344489C3B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 14A010AC4F099164569145C3 /* AnyEmail */;
+			targetProxy = 56EC70B15A5C672A3E8003AE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09307DAB69DF3E67E4B7EFB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = Push.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "AnyEmail-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				"CODE_SIGN_INJECT_BASE_ENTITLEMENTS[sdk=macosx*]" = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=iphone*]" = MobileInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AnyEmail;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		111713C6A94811E8067E8813 /* CloudDebug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AnyEmail;
+			};
+			name = CloudDebug;
+		};
+		159A49A16F33042FD7888BE2 /* CloudRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AnyEmail;
+			};
+			name = CloudRelease;
+		};
+		1D8E9924E48E96C317D6E6A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AnyEmail;
+			};
+			name = Debug;
+		};
+		5B61AD572B3B920463614CCC /* CloudRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "AnyEmail-iCloud.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "AnyEmail-iCloud-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "$(ANYEMAIL_TEAM)";
+				ENABLE_APP_SANDBOX = YES;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=iphone*]" = MobileInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AnyEmail;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ANYEMAIL_BUNDLE_ID)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ANYEMAIL_ICLOUD";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = CloudRelease;
+		};
+		5E979181AE318D607B574C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		616D89201F8E5F7C96E94831 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = Push.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=iphone*]" = MobileInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AnyEmail;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6193BFCBA9F3986283F14A27 /* CloudRelease */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB1C3DE4F0CCCE92D6F89B41 /* CloudSigning.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = CloudRelease;
+		};
+		B3901B7318FB017E8CC753F3 /* CloudDebug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "AnyEmail-iCloud.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "AnyEmail-iCloud-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "$(ANYEMAIL_TEAM)";
+				ENABLE_APP_SANDBOX = YES;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=iphone*]" = MobileInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AnyEmail;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(ANYEMAIL_BUNDLE_ID)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ANYEMAIL_ICLOUD";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = CloudDebug;
+		};
+		B612A82E5E90975390960659 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B71A886C80B7D87395322531 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnyEmail.UITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AnyEmail;
+			};
+			name = Release;
+		};
+		CC647C9C449247120252DB76 /* CloudDebug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB1C3DE4F0CCCE92D6F89B41 /* CloudSigning.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = CloudDebug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28D43F04E546F15A33C49BA2 /* Build configuration list for PBXProject "AnyEmail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC647C9C449247120252DB76 /* CloudDebug */,
+				6193BFCBA9F3986283F14A27 /* CloudRelease */,
+				5E979181AE318D607B574C33 /* Debug */,
+				B612A82E5E90975390960659 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		60478EF65F84193C96D3A088 /* Build configuration list for PBXNativeTarget "AnyEmailUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				111713C6A94811E8067E8813 /* CloudDebug */,
+				159A49A16F33042FD7888BE2 /* CloudRelease */,
+				1D8E9924E48E96C317D6E6A7 /* Debug */,
+				B71A886C80B7D87395322531 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70C24EEDCF7618C1A9F5A0DC /* Build configuration list for PBXNativeTarget "AnyEmail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3901B7318FB017E8CC753F3 /* CloudDebug */,
+				5B61AD572B3B920463614CCC /* CloudRelease */,
+				616D89201F8E5F7C96E94831 /* Debug */,
+				09307DAB69DF3E67E4B7EFB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 456FA4F5E4E871F531832676 /* Project object */;
+}

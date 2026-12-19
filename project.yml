@@ -1,0 +1,121 @@
+name: AnyEmail
+options:
+  defaultConfig: Release
+configs:
+  Debug: debug
+  Release: release
+  CloudDebug: debug
+  CloudRelease: release
+configFiles:
+  CloudDebug: CloudSigning.xcconfig
+  CloudRelease: CloudSigning.xcconfig
+fileGroups:
+  - AnyEmail-iCloud.entitlements
+  - AnyEmail-iCloud-macOS.entitlements
+  - AnyEmail-macOS.entitlements
+  - Push.entitlements
+  - MobileInfo.plist
+x-cloud-settings: &cloud-settings
+  PRODUCT_BUNDLE_IDENTIFIER: "$(ANYEMAIL_BUNDLE_ID)"
+  DEVELOPMENT_TEAM: "$(ANYEMAIL_TEAM)"
+  CODE_SIGN_STYLE: Automatic
+  CODE_SIGN_IDENTITY: Apple Development
+  "CODE_SIGN_IDENTITY[sdk=macosx*]": Apple Development
+  CODE_SIGN_ENTITLEMENTS: AnyEmail-iCloud.entitlements
+  "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": AnyEmail-iCloud-macOS.entitlements
+  "ENABLE_HARDENED_RUNTIME[sdk=macosx*]": YES
+  SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) ANYEMAIL_ICLOUD"
+targets:
+  AnyEmail:
+    type: application
+    supportedDestinations: [macOS, iOS]
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.AnyEmail
+        "INFOPLIST_FILE[sdk=iphone*]": MobileInfo.plist
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "0.2.0"
+        CURRENT_PROJECT_VERSION: 2
+        INFOPLIST_KEY_CFBundleDisplayName: AnyEmail
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+      configs:
+        CloudDebug: *cloud-settings
+        CloudRelease: *cloud-settings
+        Debug:
+          "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]": Push.entitlements
+        Release:
+          "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]": Push.entitlements
+          "CODE_SIGN_INJECT_BASE_ENTITLEMENTS[sdk=macosx*]": NO
+          "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": AnyEmail-macOS.entitlements
+          "ENABLE_HARDENED_RUNTIME[sdk=macosx*]": YES
+  AnyEmailUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [UITests]
+    dependencies:
+      - target: AnyEmail
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.AnyEmail.UITests
+        TEST_TARGET_NAME: AnyEmail
+        SWIFT_VERSION: "5.0"
+schemes:
+  AnyEmail:
+    build:
+      targets:
+        AnyEmail: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+    analyze:
+      config: Debug
+    profile:
+      config: Release
+    archive:
+      config: Release
+  AnyEmail iCloud:
+    build:
+      targets:
+        AnyEmail: all
+    run:
+      config: CloudDebug
+    test:
+      config: CloudDebug
+    analyze:
+      config: CloudDebug
+    profile:
+      config: CloudRelease
+    archive:
+      config: CloudRelease
+  AnyEmailUITests:
+    build:
+      targets:
+        AnyEmail: all
+        AnyEmailUITests: [test]
+    test:
+      config: Debug
+      targets: [AnyEmailUITests]
+    run:
+      config: Debug
+    analyze:
+      config: Debug
+    profile:
+      config: Release
+    archive:
+      config: Release

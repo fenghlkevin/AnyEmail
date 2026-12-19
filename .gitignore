@@ -1,0 +1,13 @@
+/Build/
+/CloudSigning.local.xcconfig
+/DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+/PushRelay/config.json
+/PushRelay/state.json*
+/PushRelay/*.password
+/PushRelay/*.code
+/PushRelay/__pycache__/
+*.p8
+/ADMIN.local.md

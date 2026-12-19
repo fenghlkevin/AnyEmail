@@ -1,0 +1,20 @@
+{
+  "topic": "com.example.AnyEmail.cloud",
+  "teamId": "APPLE_TEAM_ID",
+  "keyId": "APNS_KEY_ID",
+  "keyFile": "/etc/anyemail/AuthKey.p8",
+  "production": false,
+  "stateFile": "/var/lib/anyemail/state.json",
+  "python": "/usr/bin/python3",
+  "port": 8787,
+  "accounts": [
+    {
+      "id": "personal",
+      "host": "imap.gmail.com",
+      "port": 993,
+      "email": "user@gmail.com",
+      "passwordFile": "/etc/anyemail/personal.password",
+      "codeFile": "/etc/anyemail/personal.code"
+    }
+  ]
+}
